@@ -1,0 +1,22 @@
+﻿@using System.Net.Http
+@using System.Net.Http.Json
+@using Microsoft.AspNetCore.Components.Forms
+@using Microsoft.AspNetCore.Components.Routing
+@using Microsoft.AspNetCore.Components.Web
+@using Microsoft.AspNetCore.Components.Web.Virtualization
+@using Microsoft.AspNetCore.Components.WebAssembly.Http
+@using Microsoft.JSInterop
+@using BlazorWasm.WeatherApp
+@using BlazorWasm.WeatherApp.Services
+@using BlazorWasm.WeatherApp.Shared
+@using MudBlazor
+@using Blazored.Modal
+@inject Blazored.SessionStorage.ISessionStorageService SessionStorage
+@inject IDialogService DialogService
+@inject ICurrentWeatherService CurrentWeatherService
+@inject IFiveDaysForecastService FiveDaysForecastService
+@inject ITodayHighlightsService TodayHighlightsService
+@inject ITodayForecastService TodayForecastService
+@inject IGeoCityService GeoCityService
+@inject Blazored.LocalStorage.ILocalStorageService LocalStorage
+@inject IDbService Db
